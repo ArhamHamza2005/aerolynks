@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
-import { ArrowRight, Code2, Smartphone, Zap } from "lucide-react";
+import { ArrowRight, Code2, Gauge, Handshake, Layers3, MessageSquareMore, Palette, Rocket, ShieldCheck, Smartphone, Zap } from "lucide-react";
 
 function TechGlobe() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -245,35 +245,35 @@ function TechGlobe() {
 
 export default function Home() {
   const services = [
-    {
-      icon: Code2,
-      title: "Website Development",
-      description:
-        "Fast, scalable web applications and stunning websites built with modern technologies.",
-      link: "/services#development",
-    },
-    {
-      icon: Smartphone,
-      title: "App Development",
-      description:
-        "High-performance iOS & Android apps that engage users and drive real results.",
-      link: "/services#mobile",
-    },
-    {
-      icon: Zap,
-      title: "Graphic Design",
-      description:
-        "Creative visual designs that tell your brand story and captivate your audience.",
-      link: "/services#design",
-    },
-    {
-      icon: Code2,
-      title: "Strategic Consulting",
-      description:
-        "Expert guidance to transform your ideas into successful digital solutions.",
-      link: "/services#consulting",
-    },
-  ];
+  {
+    icon: Code2,
+    title: "Web Development",
+    description:
+      "Custom websites and web applications built for speed, scalability, and business growth.",
+    link: "/services#development",
+  },
+  {
+    icon: Smartphone,
+    title: "Mobile App Development",
+    description:
+      "High-performance iOS and Android applications designed to deliver seamless user experiences.",
+    link: "/services#mobile",
+  },
+  {
+    icon: Zap,
+    title: "AI Automation",
+    description:
+      "Automate repetitive tasks and streamline business operations with intelligent AI-powered solutions.",
+    link: "/services#ai",
+  },
+  {
+    icon: Palette,
+    title: "UI/UX & Branding",
+    description:
+      "Beautiful user experiences and impactful brand identities that build trust and drive engagement.",
+    link: "/services#design",
+  },
+];
 
   const stats = [
     { value: "8+", label: "Happy Clients" },
@@ -281,6 +281,45 @@ export default function Home() {
     { value: "1+", label: "Years Experience" },
     { value: "25+", label: "Countries Served" },
   ];
+
+  const whyChoose = [
+  {
+    icon: Rocket,
+    title: "Modern Tech Stack",
+    description:
+      "Built with React, Next.js, Node.js and modern technologies for scalable business solutions.",
+  },
+  {
+    icon: Gauge,
+    title: "Fast & Reliable Delivery",
+    description:
+      "Efficient development process with clear timelines and high-quality delivery.",
+  },
+  {
+    icon: Layers3,
+    title: "Business-Focused Solutions",
+    description:
+      "We build software that solves real business problems and supports long-term growth.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Scalable Architecture",
+    description:
+      "Applications designed to grow with your business without sacrificing performance.",
+  },
+  {
+    icon: Handshake,
+    title: "Long-Term Support",
+    description:
+      "Ongoing maintenance, updates and technical support even after project delivery.",
+  },
+  {
+    icon: MessageSquareMore,
+    title: "Transparent Communication",
+    description:
+      "Regular updates, honest communication and complete project transparency.",
+  },
+];
 
   return (
     <main className="min-h-screen bg-background">
@@ -315,38 +354,35 @@ export default function Home() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
           <div className="animate-slide-up">
-            <h1 className="text-5xl lg:text-6xl font-bold leading-tight text-foreground mb-6">
-              <span className="inline-block animate-word-reveal text-white">
-                Connecting
-              </span>
-              <span
-                className="inline-block ml-2 animate-word-reveal text-white"
-                style={{ animationDelay: "0.1s" }}
-              >
-                Ideas.
-              </span>
-              <br />
-              <span
-                className="inline-block animate-word-reveal text-accent animate-text-glow"
-                style={{ animationDelay: "0.2s" }}
-              >
-                Delivering
-              </span>
-              <span
-                className="inline-block ml-2 animate-word-reveal text-accent animate-text-glow"
-                style={{ animationDelay: "0.3s" }}
-              >
-                Solutions.
-              </span>
-            </h1>
+          <h1 className="text-5xl lg:text-6xl font-bold leading-tight text-foreground mb-6">
+  <span className="inline-block animate-word-reveal text-white">
+    Custom Software
+  </span>
+  <span
+    className="inline-block ml-2 animate-word-reveal text-white"
+    style={{ animationDelay: "0.1s" }}
+  >
+    Solutions
+  </span>
+  <br />
+  {/* <span
+    className="inline-block animate-word-reveal text-accent animate-text-glow"
+    style={{ animationDelay: "0.2s" }}
+  >
+    Solutions
+  </span> */}
+  <span
+    className="inline-block ml-2 animate-word-reveal text-accent animate-text-glow"
+    style={{ animationDelay: "0.3s" }}
+  >
+    That Help Businesses Grow
+  </span>
+</h1>
             <p
               className="text-lg text-foreground/80 mb-8 leading-relaxed max-w-lg animate-slide-up"
               style={{ animationDelay: "0.3s" }}
             >
-              AeroLynks helps businesses take off with innovative digital
-              solutions that drive real results. From app development to
-              strategic consulting, we&apos;re your partner in digital
-              transformation.
+              We design and develop modern websites, web applications, and mobile apps that help businesses attract more customers, improve operations, and grow faster.
             </p>
             <div
               className="flex flex-col sm:flex-row gap-4 mb-8 animate-slide-up"
@@ -356,15 +392,15 @@ export default function Home() {
                 href="/contact"
                 className="inline-flex items-center justify-center px-8 py-3 bg-accent text-accent-foreground rounded-lg hover:opacity-90 transition-all duration-300 font-semibold shadow-lg shadow-accent/30 hover:shadow-accent/50 hover:scale-105"
               >
-                Get Started <ArrowRight className="ml-2" size={20} />
+                Let's Build Together <ArrowRight className="ml-2" size={20} />
               </Link>
               {/* <button className="inline-flex items-center justify-center px-8 py-3 border-2 border-accent text-accent rounded-lg hover:bg-accent/10 transition-all duration-300 font-semibold hover:shadow-lg hover:shadow-accent/20">
                 Watch Video
               </button> */}
             </div>
             <p className="text-sm text-foreground/60">
-              Trusted by <span className="text-accent font-semibold">50+</span>{" "}
-              businesses worldwide
+              Helping  <span className="text-accent font-semibold">businesses</span>{" "}
+               build modern digital experiences worldwide.
             </p>
           </div>
 
@@ -428,6 +464,76 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Why Choose Aerolynks */}
+<section className="relative py-24 px-4 sm:px-6 lg:px-8 bg-card overflow-hidden">
+
+  <div className="absolute inset-0 -z-10">
+    <div className="absolute top-20 left-20 w-72 h-72 bg-accent/10 rounded-full blur-3xl"></div>
+    <div className="absolute bottom-20 right-20 w-72 h-72 bg-accent/10 rounded-full blur-3xl"></div>
+  </div>
+
+  <div className="max-w-7xl mx-auto">
+
+    <div className="text-center mb-16">
+
+      <p className="text-accent font-semibold uppercase tracking-widest">
+        WHY CHOOSE US
+      </p>
+
+      <h2 className="text-4xl lg:text-5xl font-bold mt-3 text-white">
+        Why Choose Aerolynks?
+      </h2>
+
+      <p className="max-w-3xl mx-auto mt-6 text-lg text-white/70 leading-relaxed">
+        We don't just build software—we create digital solutions that help
+        businesses grow, scale, and succeed.
+      </p>
+
+    </div>
+
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      {whyChoose.map((item, index) => {
+
+        const Icon = item.icon;
+
+        return (
+
+          <div
+            key={index}
+            className="group rounded-2xl border border-white/10 bg-background/40 backdrop-blur-sm p-8 hover:border-accent transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-accent/20"
+          >
+
+            <div className="w-14 h-14 rounded-xl bg-accent/15 flex items-center justify-center mb-6 group-hover:bg-accent/25 transition">
+
+              <Icon className="text-accent" size={28} />
+
+            </div>
+
+            <h3 className="text-xl font-semibold text-white mb-4">
+
+              {item.title}
+
+            </h3>
+
+            <p className="text-white/70 leading-relaxed">
+
+              {item.description}
+
+            </p>
+
+          </div>
+
+        );
+
+      })}
+
+    </div>
+
+  </div>
+
+</section>
+
       {/* Stats Section */}
       <section className="relative py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute inset-0 -z-10 opacity-40">
@@ -469,7 +575,7 @@ export default function Home() {
 
         <div className="max-w-4xl mx-auto text-center relative animate-slide-up">
           <h2 className="text-4xl font-bold text-foreground mb-6">
-            Ready to transform your business?
+            Let's Build Your Next Digital Success Story
           </h2>
           <p className="text-lg text-foreground/70 mb-8">
             Let&apos;s discuss your project and explore how we can help you

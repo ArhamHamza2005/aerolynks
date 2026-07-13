@@ -56,7 +56,7 @@ export function Navbar() {
               href="/contact"
               className="px-6 py-2 bg-accent text-accent-foreground rounded-lg hover:opacity-90 transition-all duration-300 font-medium text-sm shadow-lg shadow-accent/30 hover:shadow-accent/50 hover:scale-105"
             >
-              Get in Touch
+              Let's Build Together
             </Link>
           </div>
 
@@ -89,7 +89,7 @@ export function Navbar() {
                 className="block w-full text-center px-6 py-2 bg-accent text-accent-foreground rounded-lg hover:opacity-90 transition-opacity font-medium text-sm"
                 onClick={() => setIsOpen(false)}
               >
-                Get in Touch
+                Let's Build Together
               </Link>
             </div>
           </div>
